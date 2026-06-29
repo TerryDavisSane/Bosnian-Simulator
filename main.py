@@ -3,7 +3,7 @@ import random
 total_children = 10000
 while True:
     try:
-        bombs = int(input("How many bombs do you wish to deploy on Bosnian children?: "))
+        bombs = int(input("How many bombs do you wish to deploy on Bosnian children?: ")) #"we have to kill these 9/11 terrorists" - george bush on bombing bosnia in 2026
 
         if bombs < 0:
             print("Enter a valid number of bombs")
@@ -17,6 +17,9 @@ while True:
 number = random.randint (4,100)
 casualties = number * bombs
 
+if casualties > total_children:
+    casualties = total_children
+    print("Exessive death! Bosnia is no longer on the map.")
 remaining_children = total_children - casualties
 
 
@@ -40,7 +43,6 @@ while remaining_children > 0:
                 print("Enter a valid number.")
 
 
-        print("Enter a valid number of bombs.")
         number = random.randint(4, 100)
         casualties = number * bombs
 
